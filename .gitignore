@@ -1,0 +1,10 @@
+cifar_root/
+saved_models/
+.idea/
+.venv/
+*.tar.gz
+
+lol.py
+insect_data/
+images/
+experiment_results.json
